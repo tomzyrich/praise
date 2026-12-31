@@ -1,0 +1,462 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.home{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url(pexels-ben-mack-6775268.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav{
+    width: 100%;
+    height: 100px;
+    background: #0077b6 transparent;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    backdrop-filter: blur(20px);
+    z-index: 99;
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+nav ul li{
+    margin: 0em 2em;
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #0077b6;
+    font-family: century Gothic ;
+    position: relative;
+    font-weight: 800;
+}
+nav ul li a::after{
+    content: '';
+    position: absolute;
+    width:0%;
+    height: 3px;
+    background: #0077b6;
+    display: block;
+    transition: .5s ease;
+}
+nav ul li :hover::after{
+    width: 100%;
+}
+.curf button{
+    width: 150px;
+    height: 40px;
+    background: #0077b6;
+    border: none;
+    outline: none;
+    color: #fff;
+    transition: .5s;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.curf button img{
+    margin-left: 1em;
+    position: absolute;
+}
+.curf button:hover{
+    box-shadow: 2px 5px 40px 2px #0077b6;
+}
+ .text-board{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    font-family: century gothic ;
+    z-index: 2;
+    text-align: center;
+}
+.text-board h1:hover{
+    color: transparent;
+    -webkit-text-stroke: 2px  #fff;
+}
+.text-board h1{
+    font-size: 70px;
+    color: #fff;
+    transition: .5s;
+    cursor: pointer;
+}
+.curf .burf {
+    width: 150px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #fff;
+    outline: none;
+    color: #fff;
+    transition: .5s;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-right:5em ;
+}
+
+
+/*-----about----*/
+#about{
+    margin-top: 5%;
+    font-family: century gothic;
+}
+.header{
+    color: #000;
+    text-align: center;
+}
+.header h2{
+    font-size: 38px;
+}
+.header h2 span{
+    font-weight: 400;
+    text-decoration: underline;
+}
+.combine{
+    margin-top: 2em;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 5%;
+}
+.left{
+    width: auto;
+    height: auto;
+    box-shadow: 2px 5px 20px 2px rgb(158, 156, 156);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.inside{
+    width: 200px;
+    height: 200px;
+    background: none;
+    border: #000 20px solid;
+    border-radius: 50%;
+    position: absolute;
+    z-index: -1;
+    margin-left: 17em;
+    margin-top: -5em;
+    transition: .5s;
+}
+.inside-left{
+    background: url(fff.PNG);
+    width: 400px;
+    height: 550px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    z-index: 3;
+    transition: .5s;
+    cursor: pointer;
+}
+.left:hover .inside-left{
+    transform: scale(108%);
+}
+.left:hover .inside{
+    background: #000;
+}
+.right{
+    width: 400px;
+    height: 550px;
+    cursor: pointer;
+}
+.divide{
+    margin-top: 5em;
+    display: flex;
+    justify-content: space-evenly;
+}
+.div h1{
+    font-size: 35px;
+}
+.div p{
+    font-size: 12px;
+}
+.page p{
+    padding: 4em 2em;
+    text-align: justify;
+    font-size: 13px;
+}
+.page .curf{
+    margin-left: 8.5em;
+    margin-top: -2.5em;
+    width: 150px;
+}
+/*----about---*/
+
+
+
+/*----Project---*/
+
+.me{
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+.hid{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 80%;
+    height: auto;
+    padding: 2em;
+    background: #f9f9f9;
+    
+
+}
+.hidden{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-pixabay-164522.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hidden3{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-pixabay-53610.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hidden2{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-pixabay-209315.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hidden4{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-pixabay-259685.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hidden5{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-mahmut-29822456.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hidden6{
+    width: 250px;
+    height: 300px;
+    background: url(pexels-monkeytactics-749231.jpg);
+    background-position-x: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    transition: .5s;
+    border-radius: 5px;
+}
+.hid-hide{
+    width: 200px;
+    height: 40px;
+    background: #fff;
+    position: absolute;
+    margin-top: 17em;
+    box-shadow: 2px 2px 10px 2px rgb(158, 156, 156);
+    transition: .5s;
+    padding-left: 0.3em;
+    border-radius: 2px;
+}
+.hid-hide h3{
+    font-family: lucida handwriting;
+    font-size: 15px;
+}
+.hid-hide p{
+    font-weight: 300;
+    font-size: 14px;
+}
+.hidden:hover{
+    background-position-x:left ;
+}
+.hidden2:hover{
+    background-position-x:left ;
+}
+.hidden3:hover{
+    background-position-x:left ;
+}
+.hidden4:hover{
+    background-position-x:left ;
+}
+.hidden5:hover{
+    background-position-y: bottom ;
+}
+.hidden6:hover{
+    background-position-x:left ;
+}
+.hid-hide:hover{
+    box-shadow: 2px  5px 2px rgb(158, 156, 156);
+}
+#project{
+    font-family: century gothic;
+}
+/*----project----*/
+
+
+/*----testimonial---*/
+#testimonial{
+    margin-top: 8%;
+    font-family: century gothic;
+    margin-bottom: 8%;
+
+}
+#testimonial .header{
+    margin-bottom: 3%;
+}
+.test{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.testi{
+    width: 300px;
+    height: 400px;
+    box-shadow: 2px 2px 10px 2px rgb(158, 156, 156);
+    border-radius: 4px;
+    text-align: center;
+    cursor: pointer;
+    transition: .5s;
+}
+.dee{
+    font-size: 12px;
+    padding: 1em;
+}
+.testi img{
+    border-radius: 50%;
+    margin-top: 20%;
+}
+.e img{
+    margin: 0;
+}
+.testi:hover{
+    box-shadow: 2px 2px 05px 2px rgb(158, 156, 156);
+    transform: translateY(-25px);
+}
+
+
+
+
+/*----Contact---*/
+#contact{
+    font-family: century gothic;
+}
+.bisola{
+    margin-top: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: century gothic;
+}
+input{
+    width: 350px;
+    height: 40px;
+    margin-right: 2em;
+    padding-left: .5em;
+    font-weight: 200;
+    font-family: century gothic;
+    border: 1px solid #c1bdbd;
+    border-radius: 3px;
+    outline: none;
+    background-color: #f9f9f9;
+
+}
+label{
+    font-size: 21px;
+    font-weight: 100;
+}
+.semilore{
+    display:flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: century gothic;
+}
+.semilore button{
+    width: 150px;
+    height: 40px;
+    background: #0077b6;
+    border: none;
+    outline: none;
+    color: #fff;
+    transition: .5s;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 0;
+    margin-top: 1em;
+}
+.semilore button:hover{
+    box-shadow: 2px 5px 40px 2px #0077b6;
+
+}
+textarea{
+    width: 730px;
+    height: 200px;
+    margin-right: 2.2em;
+    font-family: century gothic;
+    padding-left: .5em;
+    border: 1px solid #c1bdbd;
+    border-radius: 3px;
+    outline: none;
+    background-color: #f9f9f9;
+}
+/*----Contact---*/
+
+
+
+/*----footer---*/
+#footer{
+    margin-top: 9%;
+    font-family: century gothic;
+}
+.footer{
+    width: 100%;
+    height: 300px;
+    background: #001d3d;
+}
+.foot{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center ;
+}
+
+/*----footer---*/
+
+
+
