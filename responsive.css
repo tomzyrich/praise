@@ -1,0 +1,319 @@
+body{
+    overflow-x: hidden;          /* stops sideways scrolling */
+}
+section{
+    scroll-margin-top: 80px;     /* stops the fixed nav covering section titles */
+}
+
+/* Hamburger menu: hidden on desktop, shown on small screens */
+#menu-toggle{
+    display: none;               /* overrides your global input{} style */
+}
+.hamburger{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.hamburger span{
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: .4s ease;
+}
+
+
+/*---- Large tablets / small laptops (up to 1100px) ----*/
+@media (max-width: 1100px){
+    nav ul li{
+        margin: 0 1em;
+    }
+    .combine{
+        gap: 2em;
+    }
+    .hid{
+        width: 90%;
+    }
+    .hidden, .hidden2, .hidden3,
+    .hidden4, .hidden5, .hidden6{
+        width: 220px;
+    }
+    .hid-hide{
+        width: 180px;
+    }
+    textarea{
+        width: 600px;
+    }
+    input{
+        width: 290px;
+    }
+}
+
+
+/*---- Tablets and below (up to 900px) ----*/
+@media (max-width: 900px){
+
+    /* NAVBAR: logo | Sign Up | hamburger */
+    nav{
+        height: 80px;
+        padding: 0 5%;
+        justify-content: space-between;
+    }
+    nav .logo{
+        order: 1;
+        width: 90px;
+    }
+    nav .logo img{
+        width: 100%;
+    }
+    nav .curf{
+        order: 2;
+        margin-left: auto;
+        margin-right: 1.2em;
+    }
+    .hamburger{
+        display: flex;
+        order: 3;
+    }
+
+    /* Dropdown menu */
+    nav ul{
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 1em 0;
+        background: #fff;
+        box-shadow: 0 10px 20px rgba(0,0,0,.15);
+    }
+    nav ul li{
+        margin: 1em 0;
+    }
+    #menu-toggle:checked ~ ul{
+        display: flex;
+    }
+
+    /* Hamburger turns into an X when open */
+    #menu-toggle:checked + .hamburger span:nth-child(1){
+        transform: translateY(9px) rotate(45deg);
+    }
+    #menu-toggle:checked + .hamburger span:nth-child(2){
+        opacity: 0;
+    }
+    #menu-toggle:checked + .hamburger span:nth-child(3){
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    /* HERO */
+    .text-board{
+        width: 90%;
+    }
+    .text-board h1{
+        font-size: clamp(2rem, 7vw, 3.8rem);
+        line-height: 1.2;
+        margin-bottom: .6em;
+    }
+    .text-board .curf{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1em;
+    }
+    .curf .burf{
+        margin-right: 0;
+    }
+
+    /* HEADINGS */
+    .header{
+        padding: 0 5%;
+    }
+    .header h2{
+        font-size: 30px;
+    }
+
+    /* ABOUT: stack image and text */
+    #about{
+        margin-top: 12%;
+    }
+    .combine{
+        flex-direction: column;
+        gap: 3em;
+        padding: 0 5%;
+    }
+    .inside{
+        display: none;           /* decorative circle causes overflow */
+    }
+    .left{
+        width: 100%;
+        max-width: 420px;
+    }
+    .inside-left{
+        width: 100%;
+        height: 420px;
+    }
+    .right{
+        width: 100%;
+        max-width: 480px;
+        height: auto;
+    }
+    .divide{
+        margin-top: 2em;
+        text-align: center;
+    }
+    .page p{
+        padding: 2em 1em 1em;
+    }
+    .page .curf{
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* PROJECTS */
+    .hid{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2em;
+    }
+
+    /* TESTIMONIALS */
+    .test{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2.5em;
+        padding: 0 5%;
+    }
+    .testi{
+        height: auto;
+        padding-bottom: 1.5em;
+    }
+
+    /* CONTACT */
+    #contact form{
+        padding: 0 5%;
+    }
+    .bisola{
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 600px;
+        margin: 2% auto 0;
+    }
+    .action{
+        width: 100%;
+        margin-bottom: 1.2em;
+    }
+    input{
+        width: 100%;
+        margin-right: 0;
+    }
+    .tom{
+        width: 100%;
+        max-width: 600px;
+    }
+    textarea{
+        width: 100%;
+        margin-right: 0;
+        resize: vertical;
+    }
+}
+
+
+/*---- Phones (up to 600px) ----*/
+@media (max-width: 600px){
+
+    nav{
+        height: 70px;
+    }
+    nav ul{
+        top: 70px;
+    }
+    nav .logo{
+        width: 70px;
+    }
+    nav .curf button{
+        width: 110px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .header h2{
+        font-size: 26px;
+    }
+    .header p{
+        font-size: 14px;
+    }
+
+    /* Hero buttons stack */
+    .text-board .curf{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* About */
+    .inside-left{
+        height: 360px;
+    }
+    .div h1{
+        font-size: 30px;
+    }
+
+    /* Projects: one card per row */
+    .hid{
+        flex-direction: column;
+        width: 92%;
+        padding: 1.5em 1em;
+    }
+    .hidden, .hidden2, .hidden3,
+    .hidden4, .hidden5, .hidden6{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Testimonials */
+    .testi{
+        width: 100%;
+        max-width: 340px;
+    }
+
+    /* Contact */
+    label{
+        font-size: 18px;
+    }
+}
+
+
+/*---- Very small phones (up to 380px) ----*/
+@media (max-width: 380px){
+    .text-board h1{
+        font-size: 1.8rem;
+    }
+    nav .curf button{
+        width: 95px;
+        font-size: 12px;
+    }
+    nav .curf button img{
+        display: none;
+    }
+    .inside-left{
+        height: 300px;
+    }
+}
+
+
+/*---- Touch screens: remove hover-lift effects ----*/
+@media (hover: none){
+    .testi:hover{
+        transform: none;
+    }
+    .left:hover .inside-left{
+        transform: none;
+    }
+}
