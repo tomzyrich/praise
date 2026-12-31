@@ -309,11 +309,11 @@ section{
 
 
 /*---- Touch screens: remove hover-lift effects ----*/
-@media (hover: none){
+/*@media (hover: none){
     .testi:hover{
         transform: none;
     }
     .left:hover .inside-left{
         transform: none;
     }
-}
+}*/
